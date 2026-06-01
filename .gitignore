@@ -1,0 +1,11 @@
+build/
+DerivedData/
+.xcodebuildmcp/
+*.xcuserstate
+*.xcuserdata/
+.DS_Store
+android/.gradle/
+android/.kotlin/
+android/build/
+android/local.properties
+android/app/build/

@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">食光记</string>
+    <string name="shortcut_spin_short">开转</string>
+    <string name="shortcut_spin_long">随机决定这一餐</string>
+    <string name="shortcut_history_short">历史</string>
+    <string name="shortcut_history_long">查看食光历史</string>
+    <string name="widget_today_wheel">今日转盘</string>
+</resources>

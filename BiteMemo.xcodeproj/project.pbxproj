@@ -1,0 +1,752 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 46;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		147133E9E1F1A0F8A3590268 /* BackupServiceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A01A9DE022026E11AD92B791 /* BackupServiceTests.swift */; };
+		1AA8EACFA2A4037D5AED2D6C /* CurrencyConverter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0C16B3472290B302030AB6E5 /* CurrencyConverter.swift */; };
+		1E68687A4953DF31BE3E8CFE /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = E697066AD352F339FCD50C94 /* Foundation.framework */; };
+		1F779454B6A88A53FADBB82E /* AppView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E07FCA9E8A20674FE068C38 /* AppView.swift */; };
+		2A2850C1F7D776E69BCE4454 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1D0CD78D924F38980E3F3AB8 /* Theme.swift */; };
+		2BB9E3532C16C36633B6D1CA /* SeedData.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F0EC0E8FF4590BD9C050399 /* SeedData.swift */; };
+		390484E1F12D74FD0BC9655F /* WidgetSnapshotStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = B50951541D26CC463F81B99E /* WidgetSnapshotStore.swift */; };
+		4569C29B89BC98AADABBAF6E /* TodayWheelWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 210478F29B0C89AFAE5C75C3 /* TodayWheelWidget.swift */; };
+		4EFDAA5D803173DBF47A9B5C /* StatisticsCalculatorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 57096A48422893C9BB4253CE /* StatisticsCalculatorTests.swift */; };
+		59CA35FECBFF236CDA11F322 /* ExchangeRateService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BFB5EFE6CC210B23303ED80 /* ExchangeRateService.swift */; };
+		7185803F6EA4022922C55BDC /* WheelCanvas.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5FABEB403A3D78E87EC6FE2 /* WheelCanvas.swift */; };
+		79DCE2A528A59A1A99CCA770 /* MealRecordBatchUpdater.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7632FD5D4DF67CC0E77EAF0B /* MealRecordBatchUpdater.swift */; };
+		7BA4D3DD6E5BC56162887329 /* StatisticsCalculator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7FEF07DDBD4D42649CDCFD3F /* StatisticsCalculator.swift */; };
+		8A5D5C960D69E7635776B9DD /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = E697066AD352F339FCD50C94 /* Foundation.framework */; };
+		8D1269CFAC473E0F2EF9B586 /* WheelEditorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 090D72438D341DF7F3C691A7 /* WheelEditorView.swift */; };
+		9E12A421288640A66301DEEC /* WheelRandomizerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 124B7E1C6E1F8A1674C73687 /* WheelRandomizerTests.swift */; };
+		A3B3FFC9E687DF7892BF2D65 /* WheelSpinPlannerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 24EB17AC128303FBDAA00529 /* WheelSpinPlannerTests.swift */; };
+		B4C1A2D9F7563C8AD85FE3DB /* WheelSpinPlanner.swift in Sources */ = {isa = PBXBuildFile; fileRef = A673781890367A9F3FB1E28A /* WheelSpinPlanner.swift */; };
+		B6C67422ECA0EDDB06D8E55F /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 553CA1E6C9BA3702CD640B93 /* SettingsView.swift */; };
+		B7017B99085EF9BCB1F71C30 /* WheelTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 524AB3913140A7D794374E54 /* WheelTabView.swift */; };
+		B8CA1BF7AB772BDA983F48A1 /* ShortcutIntents.swift in Sources */ = {isa = PBXBuildFile; fileRef = 91B37632EA62B4CF875C6FFC /* ShortcutIntents.swift */; };
+		BD68DE50046236946AF5C0F7 /* AppRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = C022A11CC01C2B473B97857B /* AppRouter.swift */; };
+		C7A6207D67549FF98C963F55 /* WidgetSnapshotWriter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C139AA13A078585711A34C6 /* WidgetSnapshotWriter.swift */; };
+		CDCFAE6F115FFFEC5DCE27C5 /* AppModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = C7E1C61C263DBB24DDCB4734 /* AppModels.swift */; };
+		CEAE960AD095DC72FF32A6D5 /* CurrencyConverterTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5A53BCEEA2500304ED9740D8 /* CurrencyConverterTests.swift */; };
+		D36F0BA1A23F46C8B7906501 /* BudgetNotificationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6D70D37849F84E32A089A6A7 /* BudgetNotificationService.swift */; };
+		D239E98ECF0F5181457B922B /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = E697066AD352F339FCD50C94 /* Foundation.framework */; };
+		D649BD7BD8885C942F981260 /* BackupService.swift in Sources */ = {isa = PBXBuildFile; fileRef = E0BA7C74C85749197D227AC2 /* BackupService.swift */; };
+		DB8BF0905FAC7774028F88A8 /* WheelResultSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4AC0101385E37B41829FCF43 /* WheelResultSheet.swift */; };
+		DFCFB1BDE5F120255F74BC76 /* WheelRandomizer.swift in Sources */ = {isa = PBXBuildFile; fileRef = DC755347412787AA0CF87D42 /* WheelRandomizer.swift */; };
+		E016FCB0CAA9535DF22DD0C7 /* BiteMemoWidgetExtension.appex in Embed App Extensions */ = {isa = PBXBuildFile; fileRef = D7A5CB6AFB7C8AAC8953AFD6 /* BiteMemoWidgetExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		E0CEB6F7C4F5C3DF91D92538 /* Formatters.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8001BC8BEFA321BBCD75B47B /* Formatters.swift */; };
+		F089AE036C44717CBDAC3A5D /* StatisticsTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CF6E9595A66008DCA64BA03B /* StatisticsTabView.swift */; };
+		F15A2D3D1D4F9801F2146EAE /* WidgetSnapshotStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = B50951541D26CC463F81B99E /* WidgetSnapshotStore.swift */; };
+		F443A09C0515227FEF03F44D /* BiteMemoApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 78A7A345844378EBC6A3C4E9 /* BiteMemoApp.swift */; };
+		F778EFDEA10E6BD60F0F755A /* HistoryTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A18173F92AF29AAC4D36E379 /* HistoryTabView.swift */; };
+		FCD838E35AA3502FBD4A59E0 /* MealDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 66743364462FC3DAF8317782 /* MealDetailView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		7BE5AD41F5ABBFA8AD4DA03A /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 0145DF6E15613B11C24BD896 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 1CDE521BCC046D0D12DAEB91;
+			remoteInfo = BiteMemo;
+		};
+		92E2957F71F3F87873AF12E0 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 0145DF6E15613B11C24BD896 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = AE96F02EA5B6B99F9209EBE5;
+			remoteInfo = BiteMemoWidgetExtension;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		7CBF58D90D0B07E948B5635B /* Embed App Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				E016FCB0CAA9535DF22DD0C7 /* BiteMemoWidgetExtension.appex in Embed App Extensions */,
+			);
+			name = "Embed App Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		0189D549B9895DFD9ED56848 /* Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		090D72438D341DF7F3C691A7 /* WheelEditorView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = WheelEditorView.swift; path = Views/Wheel/WheelEditorView.swift; sourceTree = "<group>"; };
+		0C16B3472290B302030AB6E5 /* CurrencyConverter.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = CurrencyConverter.swift; path = Services/CurrencyConverter.swift; sourceTree = "<group>"; };
+		124B7E1C6E1F8A1674C73687 /* WheelRandomizerTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = WheelRandomizerTests.swift; sourceTree = "<group>"; };
+		1D0CD78D924F38980E3F3AB8 /* Theme.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Theme.swift; path = App/Theme.swift; sourceTree = "<group>"; };
+		204D47F2D18D8CD3441C5541 /* BiteMemoWidget.entitlements */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.entitlements; path = BiteMemoWidget.entitlements; sourceTree = "<group>"; };
+		210478F29B0C89AFAE5C75C3 /* TodayWheelWidget.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = TodayWheelWidget.swift; sourceTree = "<group>"; };
+		24EB17AC128303FBDAA00529 /* WheelSpinPlannerTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = WheelSpinPlannerTests.swift; sourceTree = "<group>"; };
+		3BFB5EFE6CC210B23303ED80 /* ExchangeRateService.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ExchangeRateService.swift; path = Services/ExchangeRateService.swift; sourceTree = "<group>"; };
+		4AC0101385E37B41829FCF43 /* WheelResultSheet.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = WheelResultSheet.swift; path = Views/Wheel/WheelResultSheet.swift; sourceTree = "<group>"; };
+		524AB3913140A7D794374E54 /* WheelTabView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = WheelTabView.swift; path = Views/Wheel/WheelTabView.swift; sourceTree = "<group>"; };
+		553CA1E6C9BA3702CD640B93 /* SettingsView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = SettingsView.swift; path = Views/Settings/SettingsView.swift; sourceTree = "<group>"; };
+		57096A48422893C9BB4253CE /* StatisticsCalculatorTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = StatisticsCalculatorTests.swift; sourceTree = "<group>"; };
+		5A53BCEEA2500304ED9740D8 /* CurrencyConverterTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CurrencyConverterTests.swift; sourceTree = "<group>"; };
+		5C139AA13A078585711A34C6 /* WidgetSnapshotWriter.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = WidgetSnapshotWriter.swift; path = Services/WidgetSnapshotWriter.swift; sourceTree = "<group>"; };
+		63162B042EA590A5615D5E1B /* BiteMemo.entitlements */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.entitlements; path = BiteMemo.entitlements; sourceTree = "<group>"; };
+		66743364462FC3DAF8317782 /* MealDetailView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = MealDetailView.swift; path = Views/History/MealDetailView.swift; sourceTree = "<group>"; };
+		6F0EC0E8FF4590BD9C050399 /* SeedData.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = SeedData.swift; path = Services/SeedData.swift; sourceTree = "<group>"; };
+		6D70D37849F84E32A089A6A7 /* BudgetNotificationService.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = BudgetNotificationService.swift; path = Services/BudgetNotificationService.swift; sourceTree = "<group>"; };
+		7632FD5D4DF67CC0E77EAF0B /* MealRecordBatchUpdater.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = MealRecordBatchUpdater.swift; path = Services/MealRecordBatchUpdater.swift; sourceTree = "<group>"; };
+		78A7A345844378EBC6A3C4E9 /* BiteMemoApp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = BiteMemoApp.swift; sourceTree = "<group>"; };
+		7FEF07DDBD4D42649CDCFD3F /* StatisticsCalculator.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = StatisticsCalculator.swift; path = Services/StatisticsCalculator.swift; sourceTree = "<group>"; };
+		8001BC8BEFA321BBCD75B47B /* Formatters.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Formatters.swift; path = Services/Formatters.swift; sourceTree = "<group>"; };
+		80652B09C3F081864A631EE7 /* BiteMemo.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = BiteMemo.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		8E07FCA9E8A20674FE068C38 /* AppView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = AppView.swift; path = App/AppView.swift; sourceTree = "<group>"; };
+		91B37632EA62B4CF875C6FFC /* ShortcutIntents.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ShortcutIntents.swift; path = App/ShortcutIntents.swift; sourceTree = "<group>"; };
+		A01A9DE022026E11AD92B791 /* BackupServiceTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = BackupServiceTests.swift; sourceTree = "<group>"; };
+		A18173F92AF29AAC4D36E379 /* HistoryTabView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = HistoryTabView.swift; path = Views/History/HistoryTabView.swift; sourceTree = "<group>"; };
+		A673781890367A9F3FB1E28A /* WheelSpinPlanner.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = WheelSpinPlanner.swift; path = Services/WheelSpinPlanner.swift; sourceTree = "<group>"; };
+		B50951541D26CC463F81B99E /* WidgetSnapshotStore.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = WidgetSnapshotStore.swift; sourceTree = "<group>"; };
+		C022A11CC01C2B473B97857B /* AppRouter.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = AppRouter.swift; path = App/AppRouter.swift; sourceTree = "<group>"; };
+		C7E1C61C263DBB24DDCB4734 /* AppModels.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = AppModels.swift; path = Models/AppModels.swift; sourceTree = "<group>"; };
+		CF6E9595A66008DCA64BA03B /* StatisticsTabView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = StatisticsTabView.swift; path = Views/Stats/StatisticsTabView.swift; sourceTree = "<group>"; };
+		D7A5CB6AFB7C8AAC8953AFD6 /* BiteMemoWidgetExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = BiteMemoWidgetExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		DC755347412787AA0CF87D42 /* WheelRandomizer.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = WheelRandomizer.swift; path = Services/WheelRandomizer.swift; sourceTree = "<group>"; };
+		DF541638EE6B0943492D2CD4 /* BiteMemoTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = BiteMemoTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		E0BA7C74C85749197D227AC2 /* BackupService.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = BackupService.swift; path = Services/BackupService.swift; sourceTree = "<group>"; };
+		E5FABEB403A3D78E87EC6FE2 /* WheelCanvas.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = WheelCanvas.swift; path = Views/Wheel/WheelCanvas.swift; sourceTree = "<group>"; };
+		E697066AD352F339FCD50C94 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		51C60C7D6B0F6E6A41A8A361 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D239E98ECF0F5181457B922B /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		95E938F3D4AA2414D6CBE4A1 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1E68687A4953DF31BE3E8CFE /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C9AED3F18CBB0D0669F4591F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8A5D5C960D69E7635776B9DD /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		1CEB995B279D053C171FC482 /* BiteMemoWidget */ = {
+			isa = PBXGroup;
+			children = (
+				210478F29B0C89AFAE5C75C3 /* TodayWheelWidget.swift */,
+				0189D549B9895DFD9ED56848 /* Info.plist */,
+				204D47F2D18D8CD3441C5541 /* BiteMemoWidget.entitlements */,
+			);
+			name = BiteMemoWidget;
+			path = BiteMemoWidget;
+			sourceTree = "<group>";
+		};
+		2804BE4002DE916245BA6D4A /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				80652B09C3F081864A631EE7 /* BiteMemo.app */,
+				D7A5CB6AFB7C8AAC8953AFD6 /* BiteMemoWidgetExtension.appex */,
+				DF541638EE6B0943492D2CD4 /* BiteMemoTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		61354B3FA4A74FFAA1AEC3AB /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				65B4BD551F3B57694414F23D /* iOS */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		65B4BD551F3B57694414F23D /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				E697066AD352F339FCD50C94 /* Foundation.framework */,
+			);
+			name = iOS;
+			sourceTree = "<group>";
+		};
+		806D7987EDEC410359D92053 /* BiteMemo */ = {
+			isa = PBXGroup;
+			children = (
+				C022A11CC01C2B473B97857B /* AppRouter.swift */,
+				8E07FCA9E8A20674FE068C38 /* AppView.swift */,
+				91B37632EA62B4CF875C6FFC /* ShortcutIntents.swift */,
+				1D0CD78D924F38980E3F3AB8 /* Theme.swift */,
+				C7E1C61C263DBB24DDCB4734 /* AppModels.swift */,
+				E0BA7C74C85749197D227AC2 /* BackupService.swift */,
+				6D70D37849F84E32A089A6A7 /* BudgetNotificationService.swift */,
+				0C16B3472290B302030AB6E5 /* CurrencyConverter.swift */,
+				3BFB5EFE6CC210B23303ED80 /* ExchangeRateService.swift */,
+				8001BC8BEFA321BBCD75B47B /* Formatters.swift */,
+				7632FD5D4DF67CC0E77EAF0B /* MealRecordBatchUpdater.swift */,
+				6F0EC0E8FF4590BD9C050399 /* SeedData.swift */,
+				7FEF07DDBD4D42649CDCFD3F /* StatisticsCalculator.swift */,
+				DC755347412787AA0CF87D42 /* WheelRandomizer.swift */,
+				A673781890367A9F3FB1E28A /* WheelSpinPlanner.swift */,
+				5C139AA13A078585711A34C6 /* WidgetSnapshotWriter.swift */,
+				78A7A345844378EBC6A3C4E9 /* BiteMemoApp.swift */,
+				A18173F92AF29AAC4D36E379 /* HistoryTabView.swift */,
+				66743364462FC3DAF8317782 /* MealDetailView.swift */,
+				553CA1E6C9BA3702CD640B93 /* SettingsView.swift */,
+				CF6E9595A66008DCA64BA03B /* StatisticsTabView.swift */,
+				E5FABEB403A3D78E87EC6FE2 /* WheelCanvas.swift */,
+				090D72438D341DF7F3C691A7 /* WheelEditorView.swift */,
+				4AC0101385E37B41829FCF43 /* WheelResultSheet.swift */,
+				524AB3913140A7D794374E54 /* WheelTabView.swift */,
+				63162B042EA590A5615D5E1B /* BiteMemo.entitlements */,
+			);
+			name = BiteMemo;
+			path = BiteMemo;
+			sourceTree = "<group>";
+		};
+		B16143A1F796342C5EE3B8C2 /* BiteMemoTests */ = {
+			isa = PBXGroup;
+			children = (
+				A01A9DE022026E11AD92B791 /* BackupServiceTests.swift */,
+				5A53BCEEA2500304ED9740D8 /* CurrencyConverterTests.swift */,
+				57096A48422893C9BB4253CE /* StatisticsCalculatorTests.swift */,
+				124B7E1C6E1F8A1674C73687 /* WheelRandomizerTests.swift */,
+				24EB17AC128303FBDAA00529 /* WheelSpinPlannerTests.swift */,
+			);
+			name = BiteMemoTests;
+			path = BiteMemoTests;
+			sourceTree = "<group>";
+		};
+		CCE78E89ACB4AB35DBB6D024 = {
+			isa = PBXGroup;
+			children = (
+				2804BE4002DE916245BA6D4A /* Products */,
+				61354B3FA4A74FFAA1AEC3AB /* Frameworks */,
+				806D7987EDEC410359D92053 /* BiteMemo */,
+				D3B0E032F59A6E2E64C187BD /* Shared */,
+				1CEB995B279D053C171FC482 /* BiteMemoWidget */,
+				B16143A1F796342C5EE3B8C2 /* BiteMemoTests */,
+			);
+			sourceTree = "<group>";
+		};
+		D3B0E032F59A6E2E64C187BD /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				B50951541D26CC463F81B99E /* WidgetSnapshotStore.swift */,
+			);
+			name = Shared;
+			path = Shared;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		1CDE521BCC046D0D12DAEB91 /* BiteMemo */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 15D3D8837183D923816C95F7 /* Build configuration list for PBXNativeTarget "BiteMemo" */;
+			buildPhases = (
+				FB7F47FB21D9D87F40C76706 /* Sources */,
+				95E938F3D4AA2414D6CBE4A1 /* Frameworks */,
+				F36BC7EBA5EF411D824213AF /* Resources */,
+				7CBF58D90D0B07E948B5635B /* Embed App Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				A4F5F83073CFB99999581E39 /* PBXTargetDependency */,
+			);
+			name = BiteMemo;
+			productName = BiteMemo;
+			productReference = 80652B09C3F081864A631EE7 /* BiteMemo.app */;
+			productType = "com.apple.product-type.application";
+		};
+		62C6E6E19054821F3B22147E /* BiteMemoTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 594E9BC3E3D3A0459A05A4BB /* Build configuration list for PBXNativeTarget "BiteMemoTests" */;
+			buildPhases = (
+				18B4F60A6D48697799E49B9D /* Sources */,
+				C9AED3F18CBB0D0669F4591F /* Frameworks */,
+				15AA316C0C68FFE86B6F441B /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				AF458B65556626FDF703660F /* PBXTargetDependency */,
+			);
+			name = BiteMemoTests;
+			productName = BiteMemoTests;
+			productReference = DF541638EE6B0943492D2CD4 /* BiteMemoTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		AE96F02EA5B6B99F9209EBE5 /* BiteMemoWidgetExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 0B2CAF3B808FFBC150034903 /* Build configuration list for PBXNativeTarget "BiteMemoWidgetExtension" */;
+			buildPhases = (
+				723339189ECF300FE735855E /* Sources */,
+				51C60C7D6B0F6E6A41A8A361 /* Frameworks */,
+				31A9B899B36ACDD7E7B95B03 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = BiteMemoWidgetExtension;
+			productName = BiteMemoWidgetExtension;
+			productReference = D7A5CB6AFB7C8AAC8953AFD6 /* BiteMemoWidgetExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		0145DF6E15613B11C24BD896 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+			};
+			buildConfigurationList = 31429CA62A22B84D304A0413 /* Build configuration list for PBXProject "BiteMemo" */;
+			compatibilityVersion = "Xcode 3.2";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = CCE78E89ACB4AB35DBB6D024;
+			minimizedProjectReferenceProxies = 0;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 2804BE4002DE916245BA6D4A /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				1CDE521BCC046D0D12DAEB91 /* BiteMemo */,
+				AE96F02EA5B6B99F9209EBE5 /* BiteMemoWidgetExtension */,
+				62C6E6E19054821F3B22147E /* BiteMemoTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		15AA316C0C68FFE86B6F441B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		31A9B899B36ACDD7E7B95B03 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F36BC7EBA5EF411D824213AF /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		18B4F60A6D48697799E49B9D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				147133E9E1F1A0F8A3590268 /* BackupServiceTests.swift in Sources */,
+				CEAE960AD095DC72FF32A6D5 /* CurrencyConverterTests.swift in Sources */,
+				4EFDAA5D803173DBF47A9B5C /* StatisticsCalculatorTests.swift in Sources */,
+				9E12A421288640A66301DEEC /* WheelRandomizerTests.swift in Sources */,
+				A3B3FFC9E687DF7892BF2D65 /* WheelSpinPlannerTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		723339189ECF300FE735855E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				390484E1F12D74FD0BC9655F /* WidgetSnapshotStore.swift in Sources */,
+				4569C29B89BC98AADABBAF6E /* TodayWheelWidget.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FB7F47FB21D9D87F40C76706 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BD68DE50046236946AF5C0F7 /* AppRouter.swift in Sources */,
+				1F779454B6A88A53FADBB82E /* AppView.swift in Sources */,
+				B8CA1BF7AB772BDA983F48A1 /* ShortcutIntents.swift in Sources */,
+				2A2850C1F7D776E69BCE4454 /* Theme.swift in Sources */,
+				CDCFAE6F115FFFEC5DCE27C5 /* AppModels.swift in Sources */,
+				D649BD7BD8885C942F981260 /* BackupService.swift in Sources */,
+				D36F0BA1A23F46C8B7906501 /* BudgetNotificationService.swift in Sources */,
+				1AA8EACFA2A4037D5AED2D6C /* CurrencyConverter.swift in Sources */,
+				59CA35FECBFF236CDA11F322 /* ExchangeRateService.swift in Sources */,
+				E0CEB6F7C4F5C3DF91D92538 /* Formatters.swift in Sources */,
+				79DCE2A528A59A1A99CCA770 /* MealRecordBatchUpdater.swift in Sources */,
+				2BB9E3532C16C36633B6D1CA /* SeedData.swift in Sources */,
+				7BA4D3DD6E5BC56162887329 /* StatisticsCalculator.swift in Sources */,
+				DFCFB1BDE5F120255F74BC76 /* WheelRandomizer.swift in Sources */,
+				B4C1A2D9F7563C8AD85FE3DB /* WheelSpinPlanner.swift in Sources */,
+				C7A6207D67549FF98C963F55 /* WidgetSnapshotWriter.swift in Sources */,
+				F443A09C0515227FEF03F44D /* BiteMemoApp.swift in Sources */,
+				F778EFDEA10E6BD60F0F755A /* HistoryTabView.swift in Sources */,
+				FCD838E35AA3502FBD4A59E0 /* MealDetailView.swift in Sources */,
+				B6C67422ECA0EDDB06D8E55F /* SettingsView.swift in Sources */,
+				F089AE036C44717CBDAC3A5D /* StatisticsTabView.swift in Sources */,
+				7185803F6EA4022922C55BDC /* WheelCanvas.swift in Sources */,
+				8D1269CFAC473E0F2EF9B586 /* WheelEditorView.swift in Sources */,
+				DB8BF0905FAC7774028F88A8 /* WheelResultSheet.swift in Sources */,
+				B7017B99085EF9BCB1F71C30 /* WheelTabView.swift in Sources */,
+				F15A2D3D1D4F9801F2146EAE /* WidgetSnapshotStore.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		A4F5F83073CFB99999581E39 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = BiteMemoWidgetExtension;
+			target = AE96F02EA5B6B99F9209EBE5 /* BiteMemoWidgetExtension */;
+			targetProxy = 92E2957F71F3F87873AF12E0 /* PBXContainerItemProxy */;
+		};
+		AF458B65556626FDF703660F /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = BiteMemo;
+			target = 1CDE521BCC046D0D12DAEB91 /* BiteMemo */;
+			targetProxy = 7BE5AD41F5ABBFA8AD4DA03A /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		30AA4F37EB98368C0174BDD3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_ENTITLEMENTS = BiteMemo/BiteMemo.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = BiteMemo/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.yuxuanwu.bitememo;
+				PRODUCT_MODULE_NAME = BiteMemo;
+				PRODUCT_NAME = BiteMemo;
+				SDKROOT = iphoneos;
+				BITEMEMO_ENABLE_CLOUDKIT = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		6FE039ED2C967464B686DC95 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		94793CE7AFB0DE48A9DF59ED /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_ENTITLEMENTS = BiteMemoWidget/BiteMemoWidget.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = BiteMemoWidget/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @executable_path/../../Frameworks";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.yuxuanwu.bitememo.widget;
+				PRODUCT_MODULE_NAME = BiteMemoWidgetExtension;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		A35EE81DD9CFB00F81400C5B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_ENTITLEMENTS = BiteMemo/BiteMemo.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = BiteMemo/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.yuxuanwu.bitememo;
+				PRODUCT_MODULE_NAME = BiteMemo;
+				PRODUCT_NAME = BiteMemo;
+				SDKROOT = iphoneos;
+				BITEMEMO_ENABLE_CLOUDKIT = NO;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		B582F705091FD9E1113149D8 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.yuxuanwu.bitememo.tests;
+				PRODUCT_MODULE_NAME = BiteMemoTests;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/BiteMemo.app/BiteMemo";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		E2FE83E19BF42CA3661C8C81 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		E9961A7111B138D4409450A8 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.yuxuanwu.bitememo.tests;
+				PRODUCT_MODULE_NAME = BiteMemoTests;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/BiteMemo.app/BiteMemo";
+			};
+			name = Debug;
+		};
+		ED339B866BC3CFEFE383D69F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_ENTITLEMENTS = BiteMemoWidget/BiteMemoWidget.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = BiteMemoWidget/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @executable_path/../../Frameworks";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.yuxuanwu.bitememo.widget;
+				PRODUCT_MODULE_NAME = BiteMemoWidgetExtension;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		0B2CAF3B808FFBC150034903 /* Build configuration list for PBXNativeTarget "BiteMemoWidgetExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				ED339B866BC3CFEFE383D69F /* Release */,
+				94793CE7AFB0DE48A9DF59ED /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		15D3D8837183D923816C95F7 /* Build configuration list for PBXNativeTarget "BiteMemo" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				30AA4F37EB98368C0174BDD3 /* Release */,
+				A35EE81DD9CFB00F81400C5B /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		31429CA62A22B84D304A0413 /* Build configuration list for PBXProject "BiteMemo" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6FE039ED2C967464B686DC95 /* Debug */,
+				E2FE83E19BF42CA3661C8C81 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		594E9BC3E3D3A0459A05A4BB /* Build configuration list for PBXNativeTarget "BiteMemoTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B582F705091FD9E1113149D8 /* Release */,
+				E9961A7111B138D4409450A8 /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 0145DF6E15613B11C24BD896 /* Project object */;
+}
