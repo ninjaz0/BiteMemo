@@ -11,6 +11,8 @@ data class SpinPlan(
 )
 
 object WheelSpinPlanner {
+    private const val POINTER_ANGLE_DEGREES = 270.0
+
     fun plan(
         itemCount: Int,
         selectedIndex: Int,
@@ -23,9 +25,9 @@ object WheelSpinPlanner {
         val center = clampedIndex * segment + segment / 2.0
         val jitter = (randomUnit.coerceIn(0.0, 1.0) - 0.5) * segment * 0.55
         val desiredStop = center + jitter
-        val normalizedCurrent = ((currentRotationDegrees % 360f) + 360f) % 360f
+        val normalizedCurrent = normalizeDegrees(currentRotationDegrees.toDouble())
         val extraSpins = 5.0 + floor(randomUnit * 3.0)
-        val delta = extraSpins * 360.0 + ((360.0 - desiredStop - normalizedCurrent + 360.0) % 360.0)
+        val delta = extraSpins * 360.0 + normalizeDegrees(POINTER_ANGLE_DEGREES - desiredStop - normalizedCurrent)
         return SpinPlan(
             selectedIndex = clampedIndex,
             targetRotationDegrees = (currentRotationDegrees + delta).toFloat(),
@@ -36,7 +38,11 @@ object WheelSpinPlanner {
     fun indexAtRotation(itemCount: Int, rotationDegrees: Float): Int {
         val safeCount = max(1, itemCount)
         val segment = 360f / safeCount
-        val normalized = ((-rotationDegrees % 360f) + 360f) % 360f
+        val normalized = normalizeDegrees(POINTER_ANGLE_DEGREES - rotationDegrees.toDouble()).toFloat()
         return floor(normalized / segment).toInt().coerceIn(0, safeCount - 1)
+    }
+
+    private fun normalizeDegrees(degrees: Double): Double {
+        return ((degrees % 360.0) + 360.0) % 360.0
     }
 }

@@ -3,6 +3,7 @@ DerivedData/
 .xcodebuildmcp/
 *.xcuserstate
 *.xcuserdata/
+xcuserdata/
 .DS_Store
 android/.gradle/
 android/.kotlin/

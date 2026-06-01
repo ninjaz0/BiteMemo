@@ -126,10 +126,12 @@ class AppViewModel(application: Application) : AndroidViewModel(application) {
 
     suspend fun spin(currentRotationDegrees: Float = 0f): SpinOutcome? {
         val wheel = selectedWheel.value ?: return null
-        val options = dao.getOptionsForWheel(wheel.id)
+        val options = dao.getOptionsForWheel(wheel.id).sortedBy { it.sortIndex }
+        val enabledOptions = options.filter { it.isEnabled }
         val choice = WheelRandomizer.pick(wheel, options, dao.getRecords()) ?: return null
-        val selectedIndex = options.sortedBy { it.sortIndex }.indexOfFirst { it.id == choice.option.id }.coerceAtLeast(0)
-        val plan = WheelSpinPlanner.plan(options.size, selectedIndex, currentRotationDegrees)
+        val selectedIndex = enabledOptions.indexOfFirst { it.id == choice.option.id }
+        if (selectedIndex < 0) return null
+        val plan = WheelSpinPlanner.plan(enabledOptions.size, selectedIndex, currentRotationDegrees)
         return SpinOutcome(wheel, choice.option, choice, plan.targetRotationDegrees, plan.durationMillis)
     }
 
